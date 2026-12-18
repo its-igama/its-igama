@@ -3,12 +3,13 @@
   *About Me:* 
 - My name is Igor Gama.
 - I'm an IT Technician for half a decade now, turning myself into a Software Developer, still trying to get in the rythm, and now starting here on github!
-- Living in Rio, but thinking about moving out of here.  
+- Rio de Janeiro is my HOME. 
   
 *Tech Carrer*
 - I've graduated on 2020 from Middle School, where i earned my tech degree.
 - Currently Majoring at *IBMR* on Computer Science.
-- Working as an IT Technician for the last 3 Years, proudly so, and trying to get more into the dev world.
+- Worked as an IT Technician for 5 years, proudly so.
+- Tech Intern at Preshh.
 
  *Experiences*
 
